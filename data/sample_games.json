@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "塞尔达传说：旷野之息",
+    "platform": "Switch",
+    "status": "completed",
+    "hours": 92.5,
+    "rating": 10,
+    "note": "在海拉鲁随便瞎逛都能玩一下午，单机开放世界自由度天花板",
+    "added_at": "2026-08-12",
+    "completed_at": "2026-09-20"
+  },
+  {
+    "id": 2,
+    "title": "空洞骑士 (Hollow Knight)",
+    "platform": "PC",
+    "status": "completed",
+    "hours": 46.0,
+    "rating": 9,
+    "note": "圣巢氛围与配乐太绝了，打赢螳螂领主那一下超有成就感",
+    "added_at": "2026-09-25",
+    "completed_at": "2026-10-18"
+  },
+  {
+    "id": 3,
+    "title": "艾尔登法环 (Elden Ring)",
+    "platform": "PC",
+    "status": "playing",
+    "hours": 38.5,
+    "rating": 9,
+    "note": "正在探索利耶尼亚，打不过 Boss 就先到处逛街升级",
+    "added_at": "2026-11-03",
+    "completed_at": null
+  },
+  {
+    "id": 4,
+    "title": "星露谷物语 (Stardew Valley)",
+    "platform": "Steam Deck",
+    "status": "playing",
+    "hours": 24.0,
+    "rating": 9,
+    "note": "睡前听着雨声种田钓鱼，极度解压",
+    "added_at": "2026-11-18",
+    "completed_at": null
+  },
+  {
+    "id": 5,
+    "title": "哈迪斯 (Hades)",
+    "platform": "PC",
+    "status": "wishlist",
+    "hours": 0.0,
+    "rating": null,
+    "note": "听说动作手感和音乐都超顶，列入下一款通关清单",
+    "added_at": "2026-12-01",
+    "completed_at": null
+  },
+  {
+    "id": 6,
+    "title": "极乐迪斯科 (Disco Elysium)",
+    "platform": "PC",
+    "status": "wishlist",
+    "hours": 0.0,
+    "rating": null,
+    "note": "高分剧情神作，留给安静的周末慢慢沉浸体验",
+    "added_at": "2026-12-10",
+    "completed_at": null
+  }
+]

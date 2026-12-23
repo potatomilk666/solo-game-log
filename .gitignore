@@ -1,0 +1,18 @@
+# Python 编译缓存文件（不需要上传到 GitHub）
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境目录
+.venv/
+venv/
+
+# 个人本地存档与导出的清单（避免把私人记录误传到公开仓库）
+data/games.json
+exports/
+
+# 常见编辑器与系统隐藏文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
