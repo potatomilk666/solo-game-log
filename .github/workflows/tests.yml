@@ -1,0 +1,24 @@
+# GitHub Actions 自动化测试配置
+# 每次推送代码到 main，或发起 Pull Request 时，GitHub 会自动运行全部单元测试
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取仓库代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 运行全部单元测试
+        run: python -m unittest discover -s tests -v

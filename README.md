@@ -1,5 +1,7 @@
 # ✦ SOLO_GAME_LOG · 单机游戏通关记录本
 
+[![Tests](https://github.com/potatomilk666/solo-game-log/actions/workflows/tests.yml/badge.svg)](https://github.com/potatomilk666/solo-game-log/actions/workflows/tests.yml)
+
 > Y2K 复古终端风单机游戏通关记录本 & 「今晚玩什么」抽签器  
 > **纯 Python 标准库编写 · 零外部依赖 · 配齐中文教学注释，专为编程新手边玩边学设计**
 
